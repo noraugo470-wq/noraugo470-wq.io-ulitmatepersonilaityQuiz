@@ -1,0 +1,134 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffd6f5, #c7b6ff);
+    color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 25px;
+    background-color: #fff;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    color: #9835bf;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 16px;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #444;
+}
+
+#progress {
+    margin-top: 30px;
+    color: #963abf;
+    font-weight: bold;
+}
+
+.progress-bar,
+.result-bar {
+    width: 100%;
+    height: 13px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #eee;
+}
+
+.progress-bar {
+    margin: 20px 0;
+}
+
+#progress-fill,
+.result-fill {
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #df80e9, #9875ea);
+    transition: width 0.3s ease;
+}
+
+.answers {
+    margin-top: 30px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 17px;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    background-color: #f1d9fa;
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.02);
+    background-color: #daa7ef;
+}
+
+button:focus-visible {
+    outline: 3px solid #78329a;
+    outline-offset: 3px;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.results-list {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.result-card {
+    margin: 16px 0;
+}
+
+.result-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    color: #563267;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        margin: 20px auto;
+        padding: 24px 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
+    

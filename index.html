@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Type of Person Are You?</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>What Type of Person Are You? 💗</h1>
+        <p class="subtitle">Answer 30 questions to discover your personality!</p>
+
+        <section id="quiz" aria-label="Personality quiz">
+            <p id="progress" aria-live="polite">Question 1 of 30</p>
+            <div
+                class="progress-bar"
+                role="progressbar"
+                aria-label="Quiz progress"
+                aria-valuemin="0"
+                aria-valuemax="30"
+                aria-valuenow="1"
+            >
+                <div id="progress-fill"></div>
+            </div>
+
+            <h2 id="question" aria-live="polite"></h2>
+            <div class="answers">
+                <button id="answer1" type="button" onclick="buttonClicked(0)"></button>
+                <button id="answer2" type="button" onclick="buttonClicked(1)"></button>
+                <button id="answer3" type="button" onclick="buttonClicked(2)"></button>
+                <button id="answer4" type="button" onclick="buttonClicked(3)"></button>
+            </div>
+        </section>
+
+        <section id="results" aria-labelledby="main-result" hidden>
+            <h2 id="main-result"></h2>
+            <p id="description"></p>
+            <div id="percentages" class="results-list"></div>
+            <button type="button" onclick="restartQuiz()">Take the quiz again</button>
+        </section>
+    </main>
+</body>
+</html>
